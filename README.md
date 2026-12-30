@@ -1,4 +1,4 @@
-# RandomUser ETL Pipeline
+# no-docker-just-vibes
 
 ![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![requests >= 2.31.0](https://img.shields.io/badge/requests-%E2%89%A52.31.0-0F172A?style=flat-square)
@@ -9,7 +9,7 @@ A small, dependency-light Python ETL pipeline that pulls synthetic user profiles
 
 Only `requests` is installed outside the Python standard library — storage, CSV export, dataclasses, regex cleaning, and logging all rely on built-in modules.
 
-![RandomUser ETL Pipeline workflow diagram](docs/workflow.png)
+![no-docker-just-vibes workflow diagram](docs/workflow.png)
 
 ---
 
@@ -56,7 +56,7 @@ Summary charts computed directly from the 150 synthetic records in `etl_pipeline
 ## Project Layout
 
 ```text
-randomuser-etl-pipeline/
+no-docker-just-vibes/
 ├── config.py           # APIConfig, StorageConfig, and PipelineConfig dataclasses
 ├── extract.py          # Fetches JSON from RandomUser API with retry/backoff
 ├── transform.py        # Flattens nested dicts, normalizes fields, deduplicates batch
@@ -84,8 +84,8 @@ Runtime outputs (`etl_pipeline.db` and `cleaned_users.csv`) are generated locall
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/shaikmohammedrehaan48/randomuser-etl-pipeline.git
-cd randomuser-etl-pipeline
+git clone https://github.com/shaikmohammedrehaan48/no-docker-just-vibes.git
+cd no-docker-just-vibes
 ```
 
 2. Create and activate a virtual environment:
