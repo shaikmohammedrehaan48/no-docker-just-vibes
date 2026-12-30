@@ -1,0 +1,29 @@
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Pipeline runtime outputs
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.csv
+
+# Local logs & unrelated Airflow files
+logs/
+airflow.cfg
+airflow.db
+airflow-webserver.pid
+simple_auth_manager_passwords.json.generated
+
+# Environment & OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db
